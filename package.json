@@ -1,0 +1,14 @@
+{
+  "name": "paginaweb",
+  "version": "1.0.0",
+  "description": "Landing page de Alien Technology Shop — reparación de celulares, computadoras, bocinas y electrónicos en Tlaxcala.",
+  "license": "MIT",
+  "author": "Rolaxdev",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
